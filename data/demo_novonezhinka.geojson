@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Поле 1","crop":"Пшеница","yield":3.2,"moisture":28},"geometry":{"type":"Polygon","coordinates":[[[64.0,52.515],[64.02,52.515],[64.02,52.527],[64.0,52.527],[64.0,52.515]]]}},
+{"type":"Feature","properties":{"name":"Поле 2","crop":"Кукуруза","yield":6.5,"moisture":41},"geometry":{"type":"Polygon","coordinates":[[[64.025,52.515],[64.045,52.515],[64.045,52.527],[64.025,52.527],[64.025,52.515]]]}},
+{"type":"Feature","properties":{"name":"Поле 3","crop":"Подсолнечник","yield":2.1,"moisture":22},"geometry":{"type":"Polygon","coordinates":[[[64.0,52.53],[64.02,52.53],[64.02,52.542],[64.0,52.542],[64.0,52.53]]]}},
+{"type":"Feature","properties":{"name":"Поле 4","crop":"Пар","yield":0,"moisture":35},"geometry":{"type":"Polygon","coordinates":[[[64.025,52.53],[64.045,52.53],[64.045,52.542],[64.025,52.542],[64.025,52.53]]]}}
+]}
